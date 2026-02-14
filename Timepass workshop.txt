@@ -1,0 +1,17 @@
+Notes for GIT
+
+
+$ git init  :: to initialize repo
+
+$ git remote add origin https://github.com/tusharrr003/Timepass.git
+:: to add repo to git
+
+
+RCP@DESKTOP-GDH432D MINGW64 /d/Timepass (master)
+$ git remote -v
+origin  https://github.com/tusharrr003/Timepass.git (fetch)
+origin  https://github.com/tusharrr003/Timepass.git (push)
+
+:: to verify it is connected or fetch
+
+ 
